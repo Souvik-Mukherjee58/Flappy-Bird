@@ -90,6 +90,12 @@ public class LogicScript : MonoBehaviour
         if (Instance == this) Instance = null;
     }
 
+    // Mobile systems can kill a backgrounded app without warning, so write coins collected this run to disk now.
+    void OnApplicationPause(bool paused)
+    {
+        if (paused) PlayerPrefs.Save();
+    }
+
     void Start()
     {
         UI.Build(this);
