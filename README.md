@@ -97,3 +97,7 @@ Progress is stored locally with Unity `PlayerPrefs`: high score, coins, keys, ow
 - [Unity](https://unity.com/) 2021.3 LTS
 - C#
 - TextMesh Pro
+
+## License
+
+The game's code and art are released under the [MIT License](LICENSE). TextMesh Pro's bundled resources keep their own licenses: the LiberationSans font is under the SIL Open Font License (see `Assets/TextMesh Pro/Fonts`), and the EmojiOne sprites carry their own attribution (see `Assets/TextMesh Pro/Sprites`).
