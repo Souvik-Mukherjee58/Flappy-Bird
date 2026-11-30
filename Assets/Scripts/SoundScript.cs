@@ -97,10 +97,12 @@ public class SoundScript : MonoBehaviour
         return Step(ref phase, second ? 1760f : 1319f) * env * 0.3f;
     }
 
+    static readonly float[] PowerUpNotes = { 523f, 659f, 784f, 1047f };
+
     // Quick rising four-note arpeggio.
     static float PowerUp(float t, float length, ref float phase, System.Random rng)
     {
-        float[] notes = { 523f, 659f, 784f, 1047f };
+        float[] notes = PowerUpNotes;
         int n = Mathf.Min(notes.Length - 1, (int)(t / 0.07f));
         float local = t - n * 0.07f;
         float env = Mathf.Exp(-local * 10f) * (1f - t / length);
