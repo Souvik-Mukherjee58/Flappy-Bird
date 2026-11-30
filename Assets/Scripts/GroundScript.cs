@@ -52,7 +52,15 @@ public class GroundScript : MonoBehaviour
     public void RebuildSprite()
     {
         if (tiles == null) return;
+        Sprite old = tiles.sprite;
         tiles.sprite = MakeSprite(ThemeCatalog.Current, Mathf.RoundToInt(height * PixelsPerUnit));
+
+        // The previous texture and sprite were made at runtime, so Unity won't free them on its own.
+        if (old != null)
+        {
+            Destroy(old.texture);
+            Destroy(old);
+        }
     }
 
     void Layout()
