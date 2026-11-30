@@ -1,6 +1,6 @@
 # Flappy Bird (Unity)
 
-A 2D endless flyer built in Unity. Tap to flap, slip through the gaps between pipes, collect coins and power-ups, and spend your coins in the shop on new birds, trails and places to fly.
+A 2D endless flyer built in Unity, titled **Feather Flight** in-game. Tap to flap, slip through the gaps between pipes, collect coins and power-ups, and spend your coins in the shop on new birds, trails and places to fly.
 
 ## Features
 
@@ -10,11 +10,14 @@ A 2D endless flyer built in Unity. Tap to flap, slip through the gaps between pi
   - **Shield**: survive one hit
   - **Slow motion**: slows the game down for a while
   - **Coin magnet**: pulls nearby coins towards you
-- **Continue with keys**: after a crash, spend keys to keep your score and carry on. Each continue in a run costs more than the last (1, 2, 4…).
+- **Continue with keys**: after a crash, spend keys to keep your score and carry on. Each continue in a run costs more than the last (1, 2, 4…). New players start with 2 keys, and rare keys also float between the pipes.
 - **Shop**: coins persist between runs and unlock:
   - **10 bird skins**: Sunny, Coral, Sky, Mint, Lavender, Tangerine, Bubblegum, Snow, Ruby, Rainbow
   - **7 particle trails**: Smoke, Sparkle, Bubbles, Leaves, Hearts, Fire, Rainbow
   - **7 places**: Classic, Forest, Mountains, Desert, Ocean, City, Candy, each with its own sky, ground and parallax background
+  - **Keys**: 1 key for 30 coins, or 5 keys for 130 coins
+- **Settings**: volume slider, sound on/off toggle, and a button to reset your best score.
+- **Auto-pause**: the game pauses itself if you switch to another app or window mid-run.
 - **Day/night cycle**: the sky shifts from day to sunset to night as your score climbs.
 - **Juice**: screen shake, flashes, score pops and fade transitions.
 - **Sound generated in code**: every sound effect is synthesised at runtime, so the project has no audio files.
@@ -25,7 +28,7 @@ A 2D endless flyer built in Unity. Tap to flap, slip through the gaps between pi
 | Action | Input |
 | --- | --- |
 | Flap | `Space`, left mouse click or tap |
-| Pause / resume | `Esc` or `P` |
+| Pause / resume | `Esc`, `P` or the on-screen Pause button |
 
 ## Getting started
 
