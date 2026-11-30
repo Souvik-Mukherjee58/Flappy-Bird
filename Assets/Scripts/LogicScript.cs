@@ -93,7 +93,20 @@ public class LogicScript : MonoBehaviour
     // Mobile systems can kill a backgrounded app without warning, so write coins collected this run to disk now.
     void OnApplicationPause(bool paused)
     {
-        if (paused) PlayerPrefs.Save();
+        if (!paused) return;
+        PauseIfPlaying();
+        PlayerPrefs.Save();
+    }
+
+    // Switching to another app or window mid-run would otherwise let the bird fall to its death unseen.
+    void OnApplicationFocus(bool hasFocus)
+    {
+        if (!hasFocus) PauseIfPlaying();
+    }
+
+    void PauseIfPlaying()
+    {
+        if (IsPlaying && !IsPaused) TogglePause();
     }
 
     void Start()
