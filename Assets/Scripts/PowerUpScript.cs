@@ -119,11 +119,23 @@ public class PowerUpScript : MonoBehaviour
 
         if (logic.UI != null)
         {
-            string status = "";
-            if (hasShield) status += "Shield   ";
-            if (slowUntil > 0f) status += "Slow-mo " + Mathf.CeilToInt(slowUntil - Time.time) + "s   ";
-            if (magnet) status += "Magnet " + Mathf.CeilToInt(magnetUntil - Time.time) + "s";
-            logic.UI.SetPowerUpText(logic.IsPlaying ? status.Trim() : "");
+            // Only rebuild the label when something it shows has changed, not every frame.
+            int slowLeft = slowUntil > 0f ? Mathf.CeilToInt(slowUntil - Time.time) : -1;
+            int magnetLeft = magnet ? Mathf.CeilToInt(magnetUntil - Time.time) : -1;
+            bool show = logic.IsPlaying;
+            if (show != shownVisible || hasShield != shownShield || slowLeft != shownSlow || magnetLeft != shownMagnet)
+            {
+                shownVisible = show; shownShield = hasShield; shownSlow = slowLeft; shownMagnet = magnetLeft;
+                string status = "";
+                if (hasShield) status += "Shield   ";
+                if (slowLeft >= 0) status += "Slow-mo " + slowLeft + "s   ";
+                if (magnetLeft >= 0) status += "Magnet " + magnetLeft + "s";
+                logic.UI.SetPowerUpText(show ? status.Trim() : "");
+            }
         }
     }
+
+    // What the power-up label currently shows.
+    bool shownVisible, shownShield;
+    int shownSlow = -1, shownMagnet = -1;
 }
