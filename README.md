@@ -1,6 +1,35 @@
-# Flappy Bird (Unity)
+# Flappy Bird (Unity) 🐦
 
 A 2D endless flyer built in Unity, titled **Feather Flight** in-game. Tap to flap, slip through the gaps between pipes, collect coins and power-ups, and spend your coins in the shop on new birds, trails and places to fly.
+
+## Screenshots
+
+### Main Menu
+![Main Menu](Screenshots/main-menu.png)
+
+### Gameplay
+![Gameplay](Screenshots/gameplay.png)
+
+### Pause Menu
+![Pause Menu](Screenshots/pause-menu.png)
+
+### Game Over
+![Game Over](Screenshots/game-over.png)
+
+### Shop
+![Shop](Screenshots/shop.png)
+
+### Bird Skins
+![Bird Skins](Screenshots/bird-skins.png)
+
+### Trails
+![Trails](Screenshots/trails.png)
+
+### Environments
+![Environments](Screenshots/environments.png)
+
+### Settings
+![Settings](Screenshots/settings.png)
 
 ## Features
 
@@ -30,16 +59,17 @@ A 2D endless flyer built in Unity, titled **Feather Flight** in-game. Tap to fla
 | Flap | `Space`, left mouse click or tap |
 | Pause / resume | `Esc`, `P` or the on-screen Pause button |
 
-## Getting started
+## Getting Started
 
 ### Requirements
 
-- **Unity 2021.3.5f1** (LTS). Other 2021.3.x versions should also work.
+- **Unity 2021.3.5f1 (LTS)**. Other 2021.3.x versions should also work.
 - Packages are restored automatically from [`Packages/manifest.json`](Packages/manifest.json) (2D feature set, TextMesh Pro, uGUI).
 
-### Open and play
+### Open and Play
 
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/Souvik-Mukherjee58/Flappy-Bird.git
    ```
@@ -51,18 +81,20 @@ A 2D endless flyer built in Unity, titled **Feather Flight** in-game. Tap to fla
 
 Go to **File → Build Settings**, check that `Scenes/GameScreen` is in the list, pick a target platform and click **Build**.
 
-## Project structure
+## Project Structure
 
-```
+```text
 Assets/
 ├── Prefabs/          Pipe prefab (top and bottom pipe with a scoring trigger)
-├── Resources/Skins/  Purchasable bird skins (body + wing up/down sprites), loaded at runtime
+├── Resources/Skins/  Purchasable bird skins (body + wing up/down sprites)
 ├── Scenes/           GameScreen.unity, the single game scene
-├── Scripts/          All gameplay code (see below)
+├── Scripts/          All gameplay code
 ├── Sprites/          Default bird, pipe and cloud art
-└── TextMesh Pro/     TextMesh Pro essential resources (fonts, shaders, settings)
+└── TextMesh Pro/     TextMesh Pro resources
+
 Packages/             Unity package manifest and lock file
 ProjectSettings/      Unity project, physics, input, graphics and quality settings
+Screenshots/          Game screenshots for this README
 ```
 
 ### Scripts
@@ -88,11 +120,11 @@ ProjectSettings/      Unity project, physics, input, graphics and quality settin
 | `SoundScript` | Sound effects synthesised in code |
 | `SpriteFactory` | Coins, power-ups, medals, keys and other sprites drawn in code |
 
-## Saved data
+## Saved Data
 
 Progress is stored locally with Unity `PlayerPrefs`: high score, coins, keys, owned and equipped items, and sound settings.
 
-## Built with
+## Built With
 
 - [Unity](https://unity.com/) 2021.3 LTS
 - C#
