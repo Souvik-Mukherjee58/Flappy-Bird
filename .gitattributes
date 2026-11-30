@@ -1,0 +1,21 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Unity YAML assets are text
+*.unity    text
+*.prefab   text
+*.asset    text
+*.mat      text
+*.meta     text
+
+# Binary assets: never normalize line endings or diff as text
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+*.psd      binary
+*.ttf      binary
+*.otf      binary
+*.pdf      binary
+*.wav      binary
+*.mp3      binary
+*.ogg      binary
