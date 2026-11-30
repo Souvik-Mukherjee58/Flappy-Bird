@@ -287,14 +287,27 @@ public class ThemeScript : MonoBehaviour
     // Rebuilds everything for the currently selected place. Called again when the player picks a new one.
     public void ApplyTheme()
     {
-        if (far != null) Destroy(far.gameObject);
-        if (near != null) Destroy(near.gameObject);
+        DestroyLayer(far);
+        DestroyLayer(near);
 
         ThemeCatalog.Theme theme = ThemeCatalog.Current;
         far = MakeLayer(theme, false, -9);
         near = MakeLayer(theme, true, -8);
 
         if (GroundScript.Instance != null) GroundScript.Instance.RebuildSprite();
+    }
+
+    // Textures and sprites made at runtime are not freed with their GameObject, so release them explicitly.
+    static void DestroyLayer(SpriteRenderer sr)
+    {
+        if (sr == null) return;
+        Sprite sprite = sr.sprite;
+        if (sprite != null)
+        {
+            Destroy(sprite.texture);
+            Destroy(sprite);
+        }
+        Destroy(sr.gameObject);
     }
 
     SpriteRenderer MakeLayer(ThemeCatalog.Theme theme, bool isNear, int order)
