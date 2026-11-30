@@ -73,10 +73,19 @@ public class DayNightScript : MonoBehaviour
         Apply(phase);
     }
 
+    // Keys only change when the player picks another place, so build them once per place, not every frame.
+    ThemeCatalog.Theme keysTheme;
+    (float score, Color sky, float night)[] cachedKeys;
+
     void Apply(float score)
     {
         ThemeCatalog.Theme theme = ThemeCatalog.Current;
-        var keys = Keys(theme);
+        if (cachedKeys == null || keysTheme != theme)
+        {
+            cachedKeys = Keys(theme);
+            keysTheme = theme;
+        }
+        var keys = cachedKeys;
         float cycle = keys[keys.Length - 1].score;
         score = score * cycle / Mathf.Max(1, cycleLength);  // stretch the keys over cycleLength
 
