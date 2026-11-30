@@ -20,6 +20,7 @@ public class PowerUpScript : MonoBehaviour
     LogicScript logic;
     SpriteRenderer bubble;
     readonly List<CollectibleScript> nearby = new List<CollectibleScript>();
+    readonly List<SpriteRenderer> birdRenderers = new List<SpriteRenderer>();
 
     public bool IsInvulnerable => Time.time < invulnerableUntil;
 
@@ -88,7 +89,8 @@ public class PowerUpScript : MonoBehaviour
 
         // Blink while invulnerable.
         float alpha = IsInvulnerable && Mathf.Repeat(Time.time * 10f, 1f) < 0.5f ? 0.35f : 1f;
-        foreach (var sr in GetComponentsInChildren<SpriteRenderer>())
+        GetComponentsInChildren(birdRenderers);  // fills the reused list instead of allocating an array each frame
+        foreach (var sr in birdRenderers)
         {
             if (sr == bubble) continue;
             Color c = sr.color;
