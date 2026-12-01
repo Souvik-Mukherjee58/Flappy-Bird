@@ -33,7 +33,7 @@ A 2D endless flyer built in Unity, titled **Feather Flight** in-game. Tap to fla
 )
 
 ### Places
-![Places](https://github.com/user-attachments/assets/d27d03f6-5d67-4b57-ae16-68d290427235
+![Places](https://github.com/user-attachments/assets/d27d03f6-5d67-4b57-ae16-68d290427235)
 
 ### Settings
 ![Settings](https://github.com/user-attachments/assets/bad0504e-cc5d-4b6d-b585-9669dbd82ac2
