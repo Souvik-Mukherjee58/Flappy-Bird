@@ -13,7 +13,7 @@ A 2D endless flyer built in Unity, titled **Feather Flight** in-game. Tap to fla
 )
 
 ### Pause Menu
-![Pause Menu](<img width="877" height="467" alt="Screenshot 2026-12-01 115249" src="https://github.com/user-attachments/assets/dc49c957-5c49-4b3b-9747-7f39bd0821ca" />
+![Pause Menu](https://github.com/user-attachments/assets/dc49c957-5c49-4b3b-9747-7f39bd0821ca>
 )
 
 ### Game Over
