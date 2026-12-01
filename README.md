@@ -5,11 +5,11 @@ A 2D endless flyer built in Unity, titled **Feather Flight** in-game. Tap to fla
 ## Screenshots
 
 ### Main Menu
-![Main Menu](<img width="882" height="462" alt="Screenshot 2026-12-01 115055" src="https://github.com/user-attachments/assets/8ca202d4-2e41-4c1f-ba0c-c8a33210182f" />
+![Main Menu](https://github.com/user-attachments/assets/8ca202d4-2e41-4c1f-ba0c-c8a33210182f
 )
 
 ### Gameplay
-![Gameplay](<img width="876" height="467" alt="Screenshot 2026-12-01 115324" src="https://github.com/user-attachments/assets/f39d153c-4fc8-43b7-880f-74a0ebb51d97" />
+![Gameplay](https://github.com/user-attachments/assets/f39d153c-4fc8-43b7-880f-74a0ebb51d97
 )
 
 ### Pause Menu
@@ -17,27 +17,26 @@ A 2D endless flyer built in Unity, titled **Feather Flight** in-game. Tap to fla
 )
 
 ### Game Over
-![Game Over](<img width="875" height="468" alt="Screenshot 2026-12-01 115433" src="https://github.com/user-attachments/assets/93dac41f-d503-44e4-83b6-93f87f496c84" />
+![Game Over](https://github.com/user-attachments/assets/93dac41f-d503-44e4-83b6-93f87f496c84
 )
 
 ### Shop
-![Shop](<img width="881" height="467" alt="Screenshot 2026-12-01 115503" src="https://github.com/user-attachments/assets/57257294-a908-4761-9518-08de6c45bec6" />
+![Shop](https://github.com/user-attachments/assets/57257294-a908-4761-9518-08de6c45bec6
 )
 
 ### Bird Skins
-![Bird Skins](<img width="562" height="263" alt="Screenshot 2026-12-01 115540" src="https://github.com/user-attachments/assets/3ba00d66-9837-4d60-90ff-feccd84219bc" />
+![Bird Skins](https://github.com/user-attachments/assets/3ba00d66-9837-4d60-90ff-feccd84219bc
 )
 
 ### Trails
-![Trails](<img width="547" height="257" alt="Screenshot 2026-12-01 115607" src="https://github.com/user-attachments/assets/fc5db27e-3759-4156-9f2e-9c7e0440ffcf" />
+![Trails](https://github.com/user-attachments/assets/fc5db27e-3759-4156-9f2e-9c7e0440ffcf
 )
 
 ### Places
-![Places](<img width="648" height="270" alt="Screenshot 2026-12-01 115803" src="https://github.com/user-attachments/assets/d27d03f6-5d67-4b57-ae16-68d290427235" />
-)
+![Places](https://github.com/user-attachments/assets/d27d03f6-5d67-4b57-ae16-68d290427235
 
 ### Settings
-![Settings](<img width="876" height="470" alt="Screenshot 2026-12-01 115833" src="https://github.com/user-attachments/assets/bad0504e-cc5d-4b6d-b585-9669dbd82ac2" />
+![Settings](https://github.com/user-attachments/assets/bad0504e-cc5d-4b6d-b585-9669dbd82ac2
 )
 
 ## Features
